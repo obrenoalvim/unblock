@@ -45,7 +45,7 @@ No entry, no domain, or a keyword search with no target site → skip straight t
 10. **scraping-skills**: bundle of 6 academic/ethical scraping techniques (rate-limited, dataset-focused).
 11. **scrapy-web-scraping**: Scrapy framework guidance. Use for large or multi-page crawls that need a real spider, not a single fetch.
 12. **news-extractor**: dedicated news/article extraction across 12 sites (WeChat official accounts, BBC, CNN, Twitter/X, Quora, etc).
-13. **Scrapling**: standalone Python lib (already installed, CLI `scrapling`, stealth fetchers). Last resort: write and run a short script when nothing above works, e.g. `python -c "from scrapling.fetchers import Fetcher; print(Fetcher.get(url).status)"` or via Bash.
+13. **Scrapling**: standalone Python lib (`pip install scrapling`, CLI `scrapling`, stealth fetchers). Last resort: write and run a short script when nothing above works, e.g. `python -c "from scrapling.fetchers import Fetcher; print(Fetcher.get(url).status)"` or via Bash.
 
 **best-price is excluded**: separate purpose (price/coupon compare), not a general fetch fallback.
 

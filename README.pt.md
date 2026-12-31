@@ -16,6 +16,8 @@ Uma ferramenta bloqueia, dá rate limit ou volta vazia? Ela passa para a próxim
 
 [O que faz](#o-que-faz) · [Início rápido](#início-rápido) · [Como funciona](#como-funciona) · [A corrente](#a-corrente) · [Instalação](#instalação) · [Perguntas frequentes](#perguntas-frequentes)
 
+<img src=".github/social-preview.png" alt="unblock: Web research that gets past the wall." width="860">
+
 </div>
 
 ---

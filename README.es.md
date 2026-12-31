@@ -16,6 +16,8 @@
 
 [Qué hace](#qué-hace) · [Inicio rápido](#inicio-rápido) · [Cómo funciona](#cómo-funciona) · [La cadena](#la-cadena) · [Instalación](#instalación) · [Preguntas frecuentes](#preguntas-frecuentes)
 
+<img src=".github/social-preview.png" alt="unblock: Web research that gets past the wall." width="860">
+
 </div>
 
 ---

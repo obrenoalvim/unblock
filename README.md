@@ -16,6 +16,8 @@ One tool gets blocked, rate-limited or returns nothing? It moves to the next of 
 
 [What it does](#what-it-does) · [Quick start](#quick-start) · [How it works](#how-it-works) · [The chain](#the-chain) · [Install](#install) · [FAQ](#faq)
 
+<img src=".github/social-preview.png" alt="unblock: Web research that gets past the wall." width="860">
+
 </div>
 
 ---
